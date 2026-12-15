@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "1.6.2",
-  "note": "مهم: احذف التطبيق القديم أولا من إعدادات الهاتف، ثم اضغط هنا لتحميل النسخة الجديدة وتثبيتها. بياناتك القديمة ستُمسح لأن مفتاح التوقيع تغيّر. الجديد: قضاء الصلوات وإذاعة القرآن الكريم.",
-  "url": "https://github.com/mrtefa/alduha-altaqwa-updates/releases/download/v1.6.2/alduha-altaqwa.apk",
-  "sha256": "c4737f9820afe742dcfdfe409dc991dec5ba2fe3193a5d7fd8a1cd86e66cd031"
+ "versionCode": 13,
+ "versionName": "1.6.3",
+ "note": "الجديد: قسم حفظ القرآن — اختر السورة ونطاق الآيات والقارئ وعدد التكرار، وراجع بعد الحفظ. نزّل صوت النطاق مرة واحدة ليعمل دون إنترنت.",
+ "url": "https://github.com/mrtefa/alduha-altaqwa-updates/releases/download/v1.6.3/alduha-altaqwa.apk",
+ "sha256": "9319e954c873d32d15cf54f84594147850e2eb9796d278b3ba0397d80673cbbf"
 }
