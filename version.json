@@ -1,7 +1,7 @@
 {
- "versionCode": 13,
- "versionName": "1.6.3",
- "note": "الجديد: قسم حفظ القرآن — اختر السورة ونطاق الآيات والقارئ وعدد التكرار، وراجع بعد الحفظ. نزّل صوت النطاق مرة واحدة ليعمل دون إنترنت.",
- "url": "https://github.com/mrtefa/alduha-altaqwa-updates/releases/download/v1.6.3/alduha-altaqwa.apk",
- "sha256": "9319e954c873d32d15cf54f84594147850e2eb9796d278b3ba0397d80673cbbf"
+ "versionCode": 14,
+ "versionName": "1.6.4",
+ "note": "تحسينات قسم الحفظ: التكرار يمشي لوحده بزر تشغيل واحد، والبسملة بقت سطر مستقل فوق أول آية.",
+ "url": "https://github.com/mrtefa/alduha-altaqwa-updates/releases/download/v1.6.4/alduha-altaqwa.apk",
+ "sha256": "6c15a224b88e743cb52332fa9559a21824de1b76668cfe5853de7077ad7ba187"
 }
