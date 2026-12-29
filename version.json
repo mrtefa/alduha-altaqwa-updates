@@ -1,7 +1,7 @@
 {
- "versionCode": 14,
- "versionName": "1.6.4",
- "note": "تحسينات قسم الحفظ: التكرار يمشي لوحده بزر تشغيل واحد، والبسملة بقت سطر مستقل فوق أول آية.",
- "url": "https://github.com/mrtefa/alduha-altaqwa-updates/releases/download/v1.6.4/alduha-altaqwa.apk",
- "sha256": "6c15a224b88e743cb52332fa9559a21824de1b76668cfe5853de7077ad7ba187"
+ "versionCode": 15,
+ "versionName": "1.6.5",
+ "note": "إصلاح نافذة الآية كل ربع ساعة: بقت بتشتغل من خدمة في الخلفية فبتفضل شغالة حتى لو التطبيق مقفول، والتذكير بيرجع يشتغل لوحده لما تفتح التطبيق، وصفحة «آية» بتوريك آخر مرة ظهرت فيها.",
+ "url": "https://github.com/mrtefa/alduha-altaqwa-updates/releases/download/v1.6.5/alduha-altaqwa.apk",
+ "sha256": "31fdd642e3ccaa57d0c726a58db12fefed1fd9139fb43913f5d9702416db9e4e"
 }
