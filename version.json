@@ -1,7 +1,7 @@
 {
- "versionCode": 15,
- "versionName": "1.6.5",
- "note": "إصلاح نافذة الآية كل ربع ساعة: بقت بتشتغل من خدمة في الخلفية فبتفضل شغالة حتى لو التطبيق مقفول، والتذكير بيرجع يشتغل لوحده لما تفتح التطبيق، وصفحة «آية» بتوريك آخر مرة ظهرت فيها.",
- "url": "https://github.com/mrtefa/alduha-altaqwa-updates/releases/download/v1.6.5/alduha-altaqwa.apk",
- "sha256": "31fdd642e3ccaa57d0c726a58db12fefed1fd9139fb43913f5d9702416db9e4e"
+ "versionCode": 16,
+ "versionName": "1.6.6",
+ "note": "إعدادات نافذة الآية بقت في إيدك: تختار الفترة (٥، ١٠، ١٥، ٣٠ دقيقة أو ساعة) وتحدد الوقت اللي تظهر فيه من ساعة لساعة. ورجّعنا تنبيه التحديثات اللي كان واقف في ١.٦.٥.",
+ "url": "https://github.com/mrtefa/alduha-altaqwa-updates/releases/download/v1.6.6/alduha-altaqwa.apk",
+ "sha256": "3e8721d4bcbb29cffac1fd6a05fff9feddff889bee96e36caef5086b8ab47cc1"
 }
